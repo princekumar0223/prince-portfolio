@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://prince-portfolio-liart.vercel.app/sitemap.xml
