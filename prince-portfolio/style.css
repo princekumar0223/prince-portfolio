@@ -2076,6 +2076,164 @@ body.light-theme .btn-pedestal:hover {
     color: var(--text-secondary);
 }
 
+/* ================= SPAM DETECTION GUARD MOCKUP STYLING ================= */
+.spam-mock {
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    background: radial-gradient(circle at top right, rgba(244, 63, 94, 0.12), transparent 65%);
+}
+
+.spam-header-mock {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.spam-logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 0.95rem;
+    color: var(--white);
+}
+
+.spam-engine-badge {
+    padding: 4px 10px;
+    border-radius: var(--radius-full);
+    background: var(--gold-soft);
+    border: 1px solid var(--border-gold);
+    color: var(--gold);
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+}
+
+.spam-channels-row {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    width: fit-content;
+}
+
+.spam-ch-pill {
+    padding: 5px 11px;
+    border-radius: 7px;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: var(--text-muted);
+}
+
+.spam-ch-pill.active {
+    background: rgba(244, 63, 94, 0.16);
+    border: 1px solid rgba(244, 63, 94, 0.55);
+    color: #fb7185;
+}
+
+:root[data-theme="light"] .spam-ch-pill.active,
+body.light-theme .spam-ch-pill.active {
+    background: rgba(225, 29, 72, 0.1);
+    border-color: rgba(225, 29, 72, 0.4);
+    color: #e11d48;
+}
+
+.spam-scanner-box {
+    padding: 12px 14px;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.spam-scanner-text {
+    font-size: 0.76rem;
+    color: var(--text-secondary);
+    line-height: 1.45;
+    font-family: monospace;
+}
+
+.spam-analyze-bar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 7px 12px;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #f43f5e 0%, #e11d48 100%);
+    color: #ffffff;
+    font-size: 0.74rem;
+    font-weight: 700;
+    box-shadow: 0 4px 14px rgba(244, 63, 94, 0.35);
+}
+
+.spam-metrics-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.spam-metric {
+    padding: 10px 8px;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    text-align: center;
+}
+
+.spam-metric strong {
+    display: block;
+    font-size: 0.86rem;
+    font-weight: 700;
+    color: var(--white);
+    margin-bottom: 2px;
+}
+
+.spam-metric.danger strong {
+    color: #fb7185;
+}
+
+:root[data-theme="light"] .spam-metric.danger strong,
+body.light-theme .spam-metric.danger strong {
+    color: #e11d48;
+}
+
+.spam-metric small {
+    font-size: 0.65rem;
+    color: var(--text-muted);
+    font-weight: 500;
+}
+
+.spam-alert-pill {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 10px 13px;
+    background: rgba(244, 63, 94, 0.1);
+    border: 1px solid rgba(244, 63, 94, 0.3);
+    border-radius: 10px;
+    font-size: 0.74rem;
+    color: var(--text-secondary);
+}
+
+.spam-alert-pill strong {
+    color: #fb7185;
+}
+
+:root[data-theme="light"] .spam-alert-pill strong,
+body.light-theme .spam-alert-pill strong {
+    color: #e11d48;
+}
+
 /* PROJECT DETAILS COLUMN */
 .project-meta {
     display: flex;
